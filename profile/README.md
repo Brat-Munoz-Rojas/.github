@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://bratmunozrojas.dev">bratmunozrojas.dev</a> ·
   <a href="https://www.linkedin.com/in/bmrds">LinkedIn</a> ·
-  <a href="mailto:bratbrm@gmail.com">Correo</a>
+  <a href="mailto:contacto@bratmunozrojas.dev">Correo</a>
 </p>
 
 ---
